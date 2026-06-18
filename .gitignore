@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+Debug/
+Release/
+*.o
+*.d
+*.su
+*.cyclo
+.settings/
